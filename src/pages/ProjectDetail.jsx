@@ -81,6 +81,29 @@ export default function ProjectDetail() {
           </section>
         )}
 
+        {p.videos?.length > 0 && (
+          <section aria-labelledby="video-h" className="proj__more">
+            <h2 id="video-h" className="h3">Video</h2>
+            <div className="shots">
+              {p.videos.map((v) => (
+                <figure key={v.src} className="shot">
+                  <video
+                    src={asset(v.src)}
+                    poster={asset(v.poster)}
+                    width={v.width}
+                    height={v.height}
+                    controls
+                    muted
+                    playsInline
+                    preload="none"
+                  />
+                  {v.caption && <figcaption>{v.caption}</figcaption>}
+                </figure>
+              ))}
+            </div>
+          </section>
+        )}
+
         {p.design?.length > 0 && (
           <section aria-labelledby="design-h" className="proj__more">
             <h2 id="design-h" className="h3">The design we wired to</h2>

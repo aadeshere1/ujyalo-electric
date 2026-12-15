@@ -317,6 +317,7 @@ address { font-style: normal; }
 .proj__more { padding-top: clamp(2.5rem, 5vw, 4rem); }
 .proj__more > p { max-width: 60ch; }
 .shot { margin: 0; }
+.shot video { width: 100%; height: auto; display: block; border-radius: 6px; background: var(--night-2); max-height: 80vh; }
 .shot img { width: 100%; border-radius: 6px; background: var(--night-2); }
 .shot figcaption { color: var(--muted); font-size: 0.95rem; padding-top: 0.6rem; }
 .shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 1.75rem 1.5rem; align-items: start; }

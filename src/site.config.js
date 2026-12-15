@@ -40,6 +40,8 @@ const site = {
     'Athelene Gym',
     'Beerville Garden Restaurant',
     'Chulo Solutions',
+    'Tushita Restaurant',
+    'Bento Lounge & Bar',
   ],
   social: {
     facebook: 'https://www.facebook.com/',

@@ -103,6 +103,32 @@ export const projects = [
       { src: '/images/work/crystal-banquet-pillar-lights-installation.webp', width: 1200, height: 1600, alt: 'Row of pillars with LED backlight panels switched on during installation at Crystal Banquet', caption: 'Pillar lights during installation' },
       { src: '/images/work/crystal-banquet-pillar-lights-testing.webp', width: 1200, height: 1600, alt: 'Electrician on a ladder fitting LED pillar lights in the Crystal Banquet hall', caption: 'Testing before the carved fronts went on' },
     ],
+    videos: [
+      { src: '/video/crystal-banquet-pillars-before-after.mp4', poster: '/video/crystal-banquet-pillars-before-after.webp', width: 540, height: 960, caption: 'Before and after' },
+    ],
+  },
+  {
+    slug: 'wedding-and-festival-lights-family-homes',
+    title: 'Wedding and Tihar lights on family homes',
+    client: 'Private homes',
+    location: '',
+    year: null,
+    service: 'event-lighting',
+    summary: 'Curtain lights down every face of the house, swags across the windows and canopies of fairy lights over gates and courtyards, for weddings and Tihar.',
+    work: [
+      'Covered three- and four-storey houses top to bottom in curtain lights, with hanging star lights over doors and windows',
+      'Strung fairy-light canopies from the roof down to the gate and across the courtyard',
+      'Ran everything from a separate protected supply, so the house wiring is never overloaded',
+      'Came back after the celebrations to take every light down',
+    ],
+    images: [
+      { src: '/images/work/wedding-lights-three-storey-house.webp', width: 1600, height: 1010, alt: 'Three-storey house covered in warm white curtain lights and swags with fairy-light strings across the yard', caption: 'Wedding lights on a three-storey house' },
+      { src: '/images/work/wedding-house-gate-and-curtain-lights.webp', width: 1600, height: 1000, alt: 'Wedding gate with red and gold drapes in front of a house lit with curtain lights', caption: 'The same house with its wedding gate' },
+      { src: '/images/work/canopy-fairy-lights-brick-house-gate.webp', width: 1600, height: 1200, alt: 'Fairy-light canopy over the gate and courtyard of a red brick house at dusk', caption: 'Fairy-light canopy over the gate' },
+      { src: '/images/work/canopy-fairy-lights-brick-house-dusk.webp', width: 1280, height: 960, alt: 'Curtain lights along a brick boundary wall with a canopy of lights over the house behind', caption: 'Curtain lights along the boundary wall' },
+      { src: '/images/work/curtain-lights-green-house.webp', width: 1280, height: 960, alt: 'Large green and orange house with warm curtain lights down every floor', caption: 'Curtain lights on every floor' },
+      { src: '/images/work/multicolour-curtain-lights-white-house.webp', width: 1600, height: 1200, alt: 'White house with multicoloured curtain lights and hanging star lights over the door', caption: 'Multicoloured lights for Tihar' },
+    ],
   },
   {
     slug: 'athelene-gym-hexagon-led-lighting',
@@ -126,6 +152,43 @@ export const projects = [
     ],
   },
   {
+    slug: 'tushita-restaurant-garden-fairy-lights',
+    title: 'Fairy-light entrance and garden for Tushita Restaurant',
+    client: 'Tushita Restaurant',
+    location: '',
+    year: null,
+    service: 'event-lighting',
+    summary: 'Curtain lights hanging from the entrance sign and fairy lights wrapped through the trees and plants along the garden path.',
+    work: [
+      'Hung curtain lights from the entrance sign and gate frame',
+      'Wrapped the trees and climbers along the garden path in warm fairy lights',
+      'Kept all cabling and connections weatherproof and off the walkway',
+    ],
+    images: [
+      { src: '/images/work/tushita-restaurant-entrance-fairy-lights.webp', width: 1280, height: 960, alt: 'Tushita Restaurant entrance gate with curtain lights hanging from the sign and fairy lights along the garden path', caption: 'The entrance at night' },
+    ],
+    videos: [
+      { src: '/video/tushita-garden-fairy-lights.mp4', poster: '/video/tushita-garden-fairy-lights.webp', width: 960, height: 540, caption: 'Walking through the garden path' },
+    ],
+  },
+  {
+    slug: 'bento-lounge-valentines-heart-light',
+    title: "Valentine's heart light for Bento Lounge & Bar",
+    client: 'Bento Lounge & Bar',
+    location: '',
+    year: null,
+    service: 'event-lighting',
+    summary: "A large heart-and-arrow light outline hung over the rooftop lounge for Valentine's Day.",
+    work: [
+      'Built the heart and arrow frame and outlined it with warm fairy lights',
+      'Hung it securely from the roof structure above the seating area',
+      'Powered it from a protected outdoor socket so it could run all evening',
+    ],
+    images: [
+      { src: '/images/work/bento-lounge-valentines-heart-light.webp', width: 1066, height: 1599, alt: "Glowing heart-and-arrow light outline above the rooftop seating at Bento Lounge & Bar for Valentine's Day", caption: 'Photo: Bento Lounge & Bar' },
+    ],
+  },
+  {
     slug: 'crystal-banquet-wedding-light-tunnel',
     title: 'Wedding fairy-light tunnel at Crystal Banquet',
     client: 'Crystal Banquet',
@@ -140,6 +203,41 @@ export const projects = [
     ],
     images: [
       { src: '/images/work/crystal-banquet-wedding-light-tunnel.webp', width: 1280, height: 960, alt: 'Tunnel of warm fairy lights over a red carpet leading to a wedding reception at Crystal Banquet', caption: 'The entrance tunnel at night' },
+    ],
+  },
+  {
+    slug: 'christmas-party-hall-fairy-light-ceiling',
+    title: 'Fairy-light ceiling for a Christmas party hall',
+    client: 'Christmas party',
+    location: '',
+    year: null,
+    service: 'event-lighting',
+    summary: 'Fairy-light strings radiating from the centre of the ceiling, with curtain lights down every wall of the function hall.',
+    work: [
+      'Fixed fairy-light strings from a central point out to every edge of the ceiling',
+      'Hung curtain lights down the walls around the room',
+      'Fitted everything without drilling into the ceiling tiles, and removed it after the party',
+    ],
+    images: [
+      { src: '/images/work/christmas-party-hall-fairy-light-ceiling.webp', width: 1280, height: 960, alt: 'Function hall decorated for Christmas with fairy-light strings across the ceiling and curtain lights on the walls', caption: 'The hall ready for the party' },
+    ],
+  },
+  {
+    slug: 'tree-wrap-fairy-lights-events',
+    title: 'Tree wrap lights for events and public spaces',
+    client: 'Events and public spaces',
+    location: '',
+    year: null,
+    service: 'event-lighting',
+    summary: 'Trunks and branches wrapped tightly in warm fairy lights, turning trees into centrepieces for parties, weddings and neighbourhood celebrations.',
+    work: [
+      'Wrapped trunks and every main branch in tight spirals of fairy lights',
+      'Added coloured uplights to light the canopy above',
+      'Used outdoor-rated cable and connectors, secured so nothing hangs at head height',
+    ],
+    images: [
+      { src: '/images/work/tree-wrap-fairy-lights-party.webp', width: 900, height: 1600, alt: 'Tree wrapped in warm fairy lights with a red-lit canopy above guests at an outdoor party', caption: 'At an outdoor party' },
+      { src: '/images/work/tree-wrap-fairy-lights-street.webp', width: 1200, height: 1600, alt: 'Tree beside a street railing wrapped in warm fairy lights at night', caption: 'Beside a neighbourhood street' },
     ],
   },
   {
