@@ -84,6 +84,27 @@ export const projects = [
     ],
   },
   {
+    slug: 'crystal-banquet-hall-lighting',
+    title: 'Backlit pillars and hall lighting at Crystal Banquet',
+    client: 'Crystal Banquet',
+    location: 'Man Bhawan, Lalitpur',
+    year: null,
+    service: 'lights-fitting',
+    summary:
+      'LED backlighting inside every carved pillar of the banquet hall, with recessed downlights across the false ceiling and warm cove lines along its edges.',
+    work: [
+      'Fitted LED strip inside each wooden pillar behind diffuser panels, so the carved jali fronts glow evenly',
+      'Wired all pillar lights back to the hall control point so they switch together',
+      'Installed rows of recessed LED downlights across the false ceiling',
+      'Worked around the carpenters and decorators while the hall was being renovated',
+    ],
+    images: [
+      { src: '/images/work/crystal-banquet-hall-backlit-pillars.webp', width: 1600, height: 1200, alt: 'Crystal Banquet hall at Man Bhawan with glowing carved pillars, recessed downlights and gold ceiling trim', caption: 'The finished hall' },
+      { src: '/images/work/crystal-banquet-pillar-lights-installation.webp', width: 1200, height: 1600, alt: 'Row of pillars with LED backlight panels switched on during installation at Crystal Banquet', caption: 'Pillar lights during installation' },
+      { src: '/images/work/crystal-banquet-pillar-lights-testing.webp', width: 1200, height: 1600, alt: 'Electrician on a ladder fitting LED pillar lights in the Crystal Banquet hall', caption: 'Testing before the carved fronts went on' },
+    ],
+  },
+  {
     slug: 'athelene-gym-hexagon-led-lighting',
     title: 'Hexagon LED lights and ceiling profiles for Athelene Gym',
     client: 'Athelene Gym',
@@ -102,6 +123,23 @@ export const projects = [
       { src: '/images/work/athelene-gym-false-ceiling-led-profile.webp', width: 1280, height: 960, alt: 'False ceiling framed by a warm recessed LED profile line with rows of downlights at Athelene Gym', caption: 'LED profile frame with downlights' },
       { src: '/images/work/athelene-gym-room-ceiling-led-frame.webp', width: 1280, height: 960, alt: 'Square ceiling panel outlined with a recessed LED profile and six downlights in an Athelene Gym room', caption: 'Ceiling frame in a side room' },
       { src: '/images/work/athelene-gym-ceiling-led-profile-downlights.webp', width: 960, height: 1280, alt: 'Long ceiling panel edged with warm LED profile lines and recessed downlights at Athelene Gym', caption: 'Corridor ceiling' },
+    ],
+  },
+  {
+    slug: 'crystal-banquet-wedding-light-tunnel',
+    title: 'Wedding fairy-light tunnel at Crystal Banquet',
+    client: 'Crystal Banquet',
+    location: 'Man Bhawan, Lalitpur',
+    year: null,
+    service: 'event-lighting',
+    summary: 'A walk-through tunnel of warm fairy lights over the red carpet, leading guests from the gate to the wedding reception.',
+    work: [
+      'Built the tunnel frame and strung warm fairy lights in rows from end to end',
+      'Hung light curtains down the side drapes along the walkway',
+      'Ran the lights from a separate protected outdoor supply and took everything down after the event',
+    ],
+    images: [
+      { src: '/images/work/crystal-banquet-wedding-light-tunnel.webp', width: 1280, height: 960, alt: 'Tunnel of warm fairy lights over a red carpet leading to a wedding reception at Crystal Banquet', caption: 'The entrance tunnel at night' },
     ],
   },
   {

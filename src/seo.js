@@ -99,7 +99,7 @@ export function getMeta(path) {
     return {
       ...base,
       title: `Our work: lighting and wiring projects in Kathmandu Valley | ${site.name}`,
-      description: 'Photos of our work: LED cove and ring wall lighting for J Lon Beauty Parlour, hexagon LED lights for Athelene Gym, and ceiling LED profile lights.',
+      description: 'Photos of our work: backlit pillars and a wedding light tunnel at Crystal Banquet, LED cove lighting for J Lon Beauty Parlour and hexagon lights for Athelene Gym.',
       jsonLd: [crumbs([['Home', '/'], ['Projects', '/projects']])],
       canonical: '/projects',
     }
