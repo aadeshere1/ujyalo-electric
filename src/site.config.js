@@ -9,8 +9,8 @@ const site = {
   name: 'Ujyalo Electric',
   legalName: 'Ujyalo Electric Pvt. Ltd.',
   // Your live address, no trailing slash. Used for canonical URLs + sitemap.
-  // Currently the GitHub Pages address; change to your own domain when you have one.
-  url: 'https://aadeshere1.github.io/ujyalo-electric',
+  // Currently GitHub Pages (served via your blog domain); change when the business gets its own domain.
+  url: 'https://blog.aadeshshrestha.com.np/ujyalo-electric',
   tagline: 'Licensed electricians for homes, shops and festival lighting in Kathmandu Valley',
   phone: '+977 980-000-0000', // shown on the site
   phoneHref: '+9779800000000', // digits only, used in tel: links

@@ -25,7 +25,7 @@ By default "Send request" opens WhatsApp with the form filled in, so it works wi
 
 ## Deploy
 
-**GitHub Pages (set up):** every push to `main` runs `.github/workflows/pages.yml`, which builds with `npm run build:pages` and publishes to https://aadeshere1.github.io/ujyalo-electric/. If you rename the repo, change `/ujyalo-electric/` in the `build:pages` script and `url` in `site.config.js`.
+**GitHub Pages (set up):** every push to `main` runs `.github/workflows/pages.yml`, which builds with `npm run build:pages` and publishes to https://blog.aadeshshrestha.com.np/ujyalo-electric/ (GitHub Pages under your custom domain). If you rename the repo, change `/ujyalo-electric/` in the `build:pages` script and `url` in `site.config.js`.
 
 **Own domain later:** set `url` in `site.config.js` to the domain, add the domain under the repo's Settings > Pages, and change `build:pages` to use `BASE_PATH=/`.
 
