@@ -303,7 +303,7 @@ export const steps = [
   { title: 'Call or message', text: 'Tell us what’s wrong or what you want built. A photo on WhatsApp helps.' },
   { title: 'Site visit', text: 'We look at your wiring and board, usually within two days, and explain what we find.' },
   { title: 'Written quote', text: 'A fixed price with materials listed. No surprises halfway through the job.' },
-  { title: 'The work', text: 'Done by our own licensed electricians, with dust sheets down and the site cleaned after.' },
+  { title: 'The work', text: 'Done by Monu and his own team, with dust sheets down and the site cleaned after.' },
   { title: 'Test and hand-over', text: 'Every circuit is tested. You get a circuit chart and a one-year workmanship guarantee.' },
 ]
 
@@ -321,8 +321,8 @@ export const faqs = [
     a: 'Yes. We install decoration lights on a separate protected supply so they can’t overload your house wiring, and we come back to remove them once the event is over.',
   },
   {
-    q: 'Are your electricians licensed?',
-    a: 'All our work is carried out or supervised by licensed electricians, and we hold an electrical contractor licence. We are happy to show it before we start.',
+    q: 'Who will actually do the work?',
+    a: 'Monu Kumar Patel, our head electrician, plans and checks every job himself, and works on site with his own small team. You deal with the same person from the first call to the hand-over.',
   },
   {
     q: 'Do you wire new houses with three-phase supply?',

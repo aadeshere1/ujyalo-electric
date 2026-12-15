@@ -7,11 +7,10 @@
 
 const site = {
   name: 'Bijuli Sewa',
-  legalName: 'Bijuli Sewa',
   // Your live address, no trailing slash. Used for canonical URLs + sitemap.
   // Currently GitHub Pages (served via your blog domain); change when the business gets its own domain.
   url: 'https://blog.aadeshshrestha.com.np/ujyalo-electric',
-  tagline: 'Licensed electricians for homes, shops and festival lighting in Kathmandu Valley',
+  tagline: 'Experienced electricians for homes, shops and festival lighting in Kathmandu Valley',
   phone: '+977 984-316-5854', // shown on the site
   phoneHref: '+9779843165854', // digits only, used in tel: links
   whatsapp: '9779843165854', // country code + number, no + or spaces
@@ -30,7 +29,6 @@ const site = {
     { days: 'Saturday', open: '10:00', close: '16:00', schema: ['Sa'] },
   ],
   emergency: 'Emergency call-outs, 24 hours',
-  licence: 'Electrical contractor licence no. 0000/000', // replace with yours
   founded: 2010,
   headElectrician: { name: 'Monu Kumar Patel', title: 'Head electrician' },
   // Businesses you've worked for. Shown on the home and projects pages.

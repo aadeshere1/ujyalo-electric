@@ -20,7 +20,7 @@ export default function Home() {
           </p>
           <h1 className="hero__h">Electricians for homes, shops and festival lights in Kathmandu Valley</h1>
           <p className="hero__lede">
-            New house wiring, CCTV, automatic water motors and Tihar lighting, from a licensed team led by {site.headElectrician.name}, working since {site.founded}.
+            New house wiring, CCTV, automatic water motors and Tihar lighting, from an experienced team led by {site.headElectrician.name}, working since {site.founded}.
             Free site visit and a fixed written quote before any work starts.
           </p>
           <div className="hero__actions">
@@ -30,7 +30,7 @@ export default function Home() {
             </Link>
           </div>
           <ul className="facts">
-            <li>Licensed electrical contractor</li>
+            <li>Free site visit</li>
             <li>{site.emergency}</li>
             <li>One-year workmanship guarantee</li>
             <li>Working since {site.founded}</li>

@@ -8,7 +8,6 @@ export const business = () => ({
   '@type': 'Electrician',
   '@id': `${site.url}/#business`,
   name: site.name,
-  legalName: site.legalName,
   url: site.url,
   logo: `${site.url}/favicon.svg`,
   image: `${site.url}/images/og-image.jpg`,
@@ -81,7 +80,7 @@ export function getMeta(path) {
     return {
       ...base,
       title: `Electrician in Lalitpur & Kathmandu | ${site.name}`,
-      description: `Licensed electricians for new house wiring (single and three phase), maintenance, CCTV, automatic water motors, light fitting, telephone lines and Tihar lights across ${areas}. Free site visit.`,
+      description: `Experienced electricians for new house wiring (single and three phase), maintenance, CCTV, automatic water motors, light fitting, telephone lines and Tihar lights across ${areas}. Free site visit.`,
       jsonLd: [business(), faqLd()],
       canonical: '/',
     }

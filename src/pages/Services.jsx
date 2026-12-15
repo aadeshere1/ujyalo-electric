@@ -12,7 +12,7 @@ export default function Services() {
         </nav>
         <h1 className="pagehead__h">Electrical services in {site.areasServed.slice(0, 2).join(' and ')}</h1>
         <p className="pagehead__lede">
-          Everything below is done by our own licensed electricians, with a fixed written quote first. We cover {site.areasServed.join(', ')}.
+          Everything below is done by Monu Kumar Patel and his own team, with a fixed written quote first. We cover {site.areasServed.join(', ')}.
         </p>
       </header>
 

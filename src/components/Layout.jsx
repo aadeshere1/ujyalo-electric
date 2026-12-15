@@ -94,8 +94,6 @@ export default function Layout({ children }) {
             </p>
             <p className="foot__small">
               {site.headElectrician.title}: {site.headElectrician.name}
-              <br />
-              {site.licence}
             </p>
           </div>
           <div>
@@ -129,7 +127,7 @@ export default function Layout({ children }) {
           </div>
         </div>
         <p className="foot__base">
-          © {new Date().getFullYear()} {site.legalName}
+          © {new Date().getFullYear()} {site.name}
         </p>
       </footer>
     </>
