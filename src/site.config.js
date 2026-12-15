@@ -6,8 +6,8 @@
 // ─────────────────────────────────────────────────────────────
 
 const site = {
-  name: 'Ujyalo Electric',
-  legalName: 'Ujyalo Electric Pvt. Ltd.',
+  name: 'Bijuli Sewa',
+  legalName: 'Bijuli Sewa',
   // Your live address, no trailing slash. Used for canonical URLs + sitemap.
   // Currently GitHub Pages (served via your blog domain); change when the business gets its own domain.
   url: 'https://blog.aadeshshrestha.com.np/ujyalo-electric',
@@ -15,7 +15,7 @@ const site = {
   phone: '+977 984-316-5854', // shown on the site
   phoneHref: '+9779843165854', // digits only, used in tel: links
   whatsapp: '9779843165854', // country code + number, no + or spaces
-  email: 'hello@ujyaloelectric.com.np',
+  email: 'hello@bijulisewa.com.np',
   address: {
     street: 'Jhamsikhel Road',
     locality: 'Lalitpur',

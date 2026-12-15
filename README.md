@@ -1,4 +1,4 @@
-# Ujyalo Electric — website
+# Bijuli Sewa — website
 
 React (Vite) site for an electrician. Every page is **pre-rendered to static HTML at build time**, so Google sees full content, titles, descriptions and structured data without running JavaScript. React then takes over in the browser.
 

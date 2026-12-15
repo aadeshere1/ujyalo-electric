@@ -16,7 +16,7 @@ export default function Home() {
         <div className="hero__in">
           <div className="hero__text">
           <p className="neon" aria-hidden="true">
-            ujyalo
+            bijuli
           </p>
           <h1 className="hero__h">Electricians for homes, shops and festival lights in Kathmandu Valley</h1>
           <p className="hero__lede">
