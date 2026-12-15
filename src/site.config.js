@@ -12,9 +12,9 @@ const site = {
   // Currently GitHub Pages (served via your blog domain); change when the business gets its own domain.
   url: 'https://blog.aadeshshrestha.com.np/ujyalo-electric',
   tagline: 'Licensed electricians for homes, shops and festival lighting in Kathmandu Valley',
-  phone: '+977 980-000-0000', // shown on the site
-  phoneHref: '+9779800000000', // digits only, used in tel: links
-  whatsapp: '9779800000000', // country code + number, no + or spaces
+  phone: '+977 984-316-5854', // shown on the site
+  phoneHref: '+9779843165854', // digits only, used in tel: links
+  whatsapp: '9779843165854', // country code + number, no + or spaces
   email: 'hello@ujyaloelectric.com.np',
   address: {
     street: 'Jhamsikhel Road',
@@ -31,7 +31,16 @@ const site = {
   ],
   emergency: 'Emergency call-outs, 24 hours',
   licence: 'Electrical contractor licence no. 0000/000', // replace with yours
-  founded: 2012,
+  founded: 2010,
+  headElectrician: { name: 'Monu Kumar Patel', title: 'Head electrician' },
+  // Businesses you've worked for. Shown on the home and projects pages.
+  clients: [
+    'Crystal Banquet, Man Bhawan',
+    'J Lone Beauty Parlor',
+    'Athlene Gym',
+    'Beerville Garden Restaurant',
+    'Chulo Solutions',
+  ],
   social: {
     facebook: 'https://www.facebook.com/',
     instagram: 'https://www.instagram.com/',

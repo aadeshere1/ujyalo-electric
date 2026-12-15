@@ -109,7 +109,9 @@ export default function Contact() {
             <p className="reach__phone">
               <a href={`tel:${site.phoneHref}`}>{site.phone}</a>
             </p>
-            <p className="muted">{site.emergency}</p>
+            <p className="muted">
+              Ask for {site.headElectrician.name}, {site.headElectrician.title.toLowerCase()}. {site.emergency}.
+            </p>
             <div className="reach__btns">
               <CallButton className="btn btn--lit btn--full" />
               <WhatsAppButton className="btn btn--line btn--full" text={`Hello ${site.name}, I need an electrician.`} />

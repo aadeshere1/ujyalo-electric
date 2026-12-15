@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { services, projects } from '../data/content.js'
 import ProjectFigure from '../components/ProjectFigure.jsx'
 import { CtaBand } from './Home.jsx'
+import Clients from '../components/Clients.jsx'
 
 export default function Projects() {
   const [filter, setFilter] = useState('all')
@@ -35,6 +36,7 @@ export default function Projects() {
           <ProjectFigure key={p.slug} p={p} eager={i < 2} />
         ))}
       </div>
+      <Clients withLead={false} />
       <CtaBand />
     </>
   )

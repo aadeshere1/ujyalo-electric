@@ -5,6 +5,7 @@ import { asset } from '../base.js'
 import Festoon from '../components/Festoon.jsx'
 import { CallButton, WhatsAppButton } from '../components/Layout.jsx'
 import ProjectFigure from '../components/ProjectFigure.jsx'
+import Clients from '../components/Clients.jsx'
 
 export default function Home() {
   // The Tihar house is already the hero photo, so leave it out of this strip.
@@ -20,7 +21,7 @@ export default function Home() {
           </p>
           <h1 className="hero__h">Electricians for homes, shops and festival lights in Kathmandu Valley</h1>
           <p className="hero__lede">
-            New house wiring, CCTV, automatic water motors and Tihar lighting, from a licensed team based in {site.address.locality}.
+            New house wiring, CCTV, automatic water motors and Tihar lighting, from a licensed team led by {site.headElectrician.name}, working since {site.founded}.
             Free site visit and a fixed written quote before any work starts.
           </p>
           <div className="hero__actions">
@@ -83,6 +84,8 @@ export default function Home() {
           ))}
         </div>
       </section>
+
+      <Clients />
 
       <section className="process" aria-labelledby="how">
         <h2 id="how" className="h2">How a job runs</h2>

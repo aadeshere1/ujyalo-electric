@@ -92,7 +92,11 @@ export default function Layout({ children }) {
               <br />
               <a href={`mailto:${site.email}`} itemProp="email">{site.email}</a>
             </p>
-            <p className="foot__small">{site.licence}</p>
+            <p className="foot__small">
+              {site.headElectrician.title}: {site.headElectrician.name}
+              <br />
+              {site.licence}
+            </p>
           </div>
           <div>
             <h2 className="foot__h">Services</h2>

@@ -202,6 +202,27 @@ address { font-style: normal; }
 .pfig--big .pfig__title { font: 800 1.75rem/1.1 var(--display); }
 .pfig__meta { color: var(--muted); font-size: 0.95rem; }
 
+/* Head electrician + clients */
+.clients {
+  max-width: var(--max); margin: 0 auto; padding: 0 var(--pad) clamp(4rem, 9vw, 7rem);
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: clamp(2rem, 6vw, 6rem); align-items: start;
+}
+.clients:not(:has(.clients__lead)) { grid-template-columns: 1fr; }
+.clients__lead p { max-width: 42ch; }
+.clients__lead a { color: var(--tungsten); font-weight: 700; white-space: nowrap; }
+.clients__list ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--wire); }
+.clients__list li {
+  font: 800 clamp(1.6rem, 3.2vw, 2.4rem)/1.1 var(--display); padding: 0.7rem 0;
+  border-bottom: 1px solid var(--wire); display: flex; align-items: center; gap: 0.9rem;
+}
+.clients__list li::before {
+  content: ''; flex: none; width: 10px; height: 10px; border-radius: 50%;
+  background: var(--tungsten); box-shadow: 0 0 12px var(--tungsten);
+}
+.clients__list li.clients__more { font: 400 1.05rem/1.5 var(--body); color: var(--muted); border-bottom: 0; }
+.clients__list li.clients__more::before { background: transparent; box-shadow: none; border: 1.5px solid var(--brass); }
+@media (max-width: 760px) { .clients { grid-template-columns: 1fr; } }
+
 /* How a job runs — a real sequence, so numbered by the ol */
 .process { padding-bottom: clamp(4rem, 9vw, 7rem); }
 .process__line {

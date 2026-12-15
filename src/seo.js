@@ -34,6 +34,12 @@ export const business = () => ({
     closes: h.close,
   })),
   sameAs: Object.values(site.social),
+  employee: {
+    '@type': 'Person',
+    name: site.headElectrician.name,
+    jobTitle: site.headElectrician.title,
+    telephone: site.phoneHref,
+  },
   hasOfferCatalog: {
     '@type': 'OfferCatalog',
     name: 'Electrical services',
