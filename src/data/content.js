@@ -152,6 +152,25 @@ export const projects = [
     ],
   },
   {
+    slug: 'beerville-garden-restaurant-outdoor-bar-lighting',
+    title: 'Outdoor bar lighting for Beerville Garden Restaurant',
+    client: 'Beerville Garden Restaurant',
+    location: '',
+    year: null,
+    service: 'lights-fitting',
+    summary:
+      'Black pendant lights over the bar counter, a glowing LED strip along the base of the bar, downlights in the canopy and festoon bulbs across the garden.',
+    work: [
+      'Hung a row of black pendant lights at staggered heights over the outdoor bar counter',
+      'Fitted LED strip under the bar counter so its base glows at night',
+      'Installed downlights in the glass canopy and strung festoon bulbs over the garden seating',
+      'Used outdoor-rated fittings and sealed connections throughout, since the bar is open to the weather',
+    ],
+    images: [
+      { src: '/images/work/beerville-garden-restaurant-outdoor-bar.webp', width: 1600, height: 721, alt: 'Outdoor bar at Beerville Garden Restaurant with black pendant lights, glowing LED strip under the counter and festoon bulbs above', caption: 'The bar on opening night' },
+    ],
+  },
+  {
     slug: 'tushita-restaurant-garden-fairy-lights',
     title: 'Fairy-light entrance and garden for Tushita Restaurant',
     client: 'Tushita Restaurant',
