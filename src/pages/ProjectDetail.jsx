@@ -5,12 +5,35 @@ import { serviceName } from '../components/ProjectFigure.jsx'
 import NotFound from './NotFound.jsx'
 import { CtaBand } from './Home.jsx'
 
+function Shot({ img, first }) {
+  const tall = img.height > img.width
+  return (
+    <figure className={`shot ${tall ? 'shot--tall' : ''}`}>
+      <img
+        src={asset(img.src)}
+        alt={img.alt}
+        width={img.width}
+        height={img.height}
+        loading={first ? 'eager' : 'lazy'}
+        decoding="async"
+        {...(first ? { fetchpriority: 'high' } : {})}
+      />
+      {img.caption && <figcaption>{img.caption}</figcaption>}
+    </figure>
+  )
+}
+
 export default function ProjectDetail() {
   const { slug } = useParams()
   const i = projects.findIndex((p) => p.slug === slug)
   if (i < 0) return <NotFound />
   const p = projects[i]
   const next = projects[(i + 1) % projects.length]
+  const meta = [
+    ['Client', p.client],
+    p.location && ['Where', p.location],
+    p.year && ['When', p.year],
+  ].filter(Boolean)
 
   return (
     <>
@@ -20,18 +43,12 @@ export default function ProjectDetail() {
         </nav>
         <h1 className="pagehead__h">{p.title}</h1>
         <dl className="proj__meta">
-          <div>
-            <dt>Where</dt>
-            <dd>{p.location}</dd>
-          </div>
-          <div>
-            <dt>When</dt>
-            <dd>{p.year}</dd>
-          </div>
-          <div>
-            <dt>Client</dt>
-            <dd>{p.client}</dd>
-          </div>
+          {meta.map(([k, v]) => (
+            <div key={k}>
+              <dt>{k}</dt>
+              <dd>{v}</dd>
+            </div>
+          ))}
           <div>
             <dt>Service</dt>
             <dd>
@@ -39,19 +56,46 @@ export default function ProjectDetail() {
             </dd>
           </div>
         </dl>
-        <img className="proj__img" src={asset(p.image)} alt={p.alt} width="1200" height="800" fetchpriority="high" />
-        <div className="proj__body">
-          <p className="proj__summary">{p.summary}</p>
-          <h2 className="h3">What we did</h2>
-          <ul className="ticks">
-            {p.work.map((w) => (
-              <li key={w}>{w}</li>
-            ))}
-          </ul>
-          <p className="proj__next">
-            Next project: <Link to={`/projects/${next.slug}`}>{next.title}</Link>
-          </p>
+
+        <div className="proj__lead">
+          <Shot img={p.images[0]} first />
+          <div className="proj__body">
+            <p className="proj__summary">{p.summary}</p>
+            <h2 className="h3">What we did</h2>
+            <ul className="ticks">
+              {p.work.map((w) => (
+                <li key={w}>{w}</li>
+              ))}
+            </ul>
+          </div>
         </div>
+
+        {p.images.length > 1 && (
+          <section aria-labelledby="photos-h" className="proj__more">
+            <h2 id="photos-h" className="h3">More photos</h2>
+            <div className="shots">
+              {p.images.slice(1).map((img) => (
+                <Shot key={img.src} img={img} />
+              ))}
+            </div>
+          </section>
+        )}
+
+        {p.design?.length > 0 && (
+          <section aria-labelledby="design-h" className="proj__more">
+            <h2 id="design-h" className="h3">The design we wired to</h2>
+            <p className="muted">These are the interior designer’s renders. We planned every light circuit from them before the walls were built.</p>
+            <div className="shots">
+              {p.design.map((img) => (
+                <Shot key={img.src} img={img} />
+              ))}
+            </div>
+          </section>
+        )}
+
+        <p className="proj__next">
+          Next project: <Link to={`/projects/${next.slug}`}>{next.title}</Link>
+        </p>
       </article>
       <CtaBand />
     </>

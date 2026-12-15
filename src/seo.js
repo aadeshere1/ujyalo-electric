@@ -99,7 +99,7 @@ export function getMeta(path) {
     return {
       ...base,
       title: `Our work: lighting and wiring projects in Kathmandu Valley | ${site.name}`,
-      description: 'Photos of past jobs: Tihar house lighting, rooftop event lights, light fitting for cafés and restaurants, and electrical maintenance work.',
+      description: 'Photos of our work: LED cove and ring wall lighting for J Lon Beauty Parlour, hexagon LED lights for Athelene Gym, and ceiling LED profile lights.',
       jsonLd: [crumbs([['Home', '/'], ['Projects', '/projects']])],
       canonical: '/projects',
     }
@@ -110,9 +110,9 @@ export function getMeta(path) {
       return {
         ...base,
         type: 'article',
-        image: proj.image,
-        title: `${proj.title}, ${proj.location} | ${site.name}`,
-        description: `${proj.summary} Completed ${proj.year} in ${proj.location}.`,
+        image: proj.images[0].src,
+        title: `${proj.title} | ${site.name}`,
+        description: `${proj.summary}${proj.location ? ` ${proj.location}.` : ''} Electrical work by ${site.name}.`,
         canonical: p,
         jsonLd: [
           crumbs([['Home', '/'], ['Projects', '/projects'], [proj.title, p]]),
@@ -121,9 +121,10 @@ export function getMeta(path) {
             '@type': 'CreativeWork',
             name: proj.title,
             about: proj.summary,
-            image: site.url + proj.image,
-            dateCreated: String(proj.year),
-            locationCreated: { '@type': 'Place', name: proj.location },
+            image: proj.images.map((im) => site.url + im.src),
+            ...(proj.year && { dateCreated: String(proj.year) }),
+            ...(proj.location && { locationCreated: { '@type': 'Place', name: proj.location } }),
+            sourceOrganization: { '@type': 'Organization', name: proj.client },
             creator: { '@id': `${site.url}/#business` },
           },
         ],

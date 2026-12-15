@@ -4,15 +4,18 @@ import { asset } from '../base.js'
 
 export const serviceName = (slug) => services.find((s) => s.slug === slug)?.name ?? ''
 
+export const projectMeta = (p) => [p.location, p.year].filter(Boolean).join(', ') || p.client
+
 export default function ProjectFigure({ p, big = false, eager = false }) {
+  const cover = p.images[0]
   return (
     <figure className={`pfig ${big ? 'pfig--big' : ''}`}>
       <Link to={`/projects/${p.slug}`} className="pfig__img">
         <img
-          src={asset(p.image)}
-          alt={p.alt}
-          width="1200"
-          height="800"
+          src={asset(cover.src)}
+          alt={cover.alt}
+          width={cover.width}
+          height={cover.height}
           loading={eager ? 'eager' : 'lazy'}
           decoding="async"
           {...(eager ? { fetchpriority: 'high' } : {})}
@@ -23,7 +26,7 @@ export default function ProjectFigure({ p, big = false, eager = false }) {
           {p.title}
         </Link>
         <span className="pfig__meta">
-          {p.location}, {p.year}
+          {projectMeta(p)}
         </span>
       </figcaption>
     </figure>

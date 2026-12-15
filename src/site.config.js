@@ -36,8 +36,8 @@ const site = {
   // Businesses you've worked for. Shown on the home and projects pages.
   clients: [
     'Crystal Banquet, Man Bhawan',
-    'J Lone Beauty Parlor',
-    'Athlene Gym',
+    'J Lon Beauty Parlour',
+    'Athelene Gym',
     'Beerville Garden Restaurant',
     'Chulo Solutions',
   ],

@@ -25,7 +25,7 @@ const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 ${routes
   .map((u) => {
     const p = imgFor(u)
-    const img = p ? `\n    <image:image><image:loc>${site.url}${p.image}</image:loc></image:image>` : ''
+    const img = p ? p.images.map((im) => `\n    <image:image><image:loc>${site.url}${im.src}</image:loc></image:image>`).join('') : ''
     return `  <url>\n    <loc>${site.url}${u === '/' ? '/' : u + '/'}</loc>\n    <lastmod>${today}</lastmod>${img}\n  </url>`
   })
   .join('\n')}

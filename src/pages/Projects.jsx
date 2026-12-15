@@ -17,9 +17,10 @@ export default function Projects() {
           <Link to="/">Home</Link> / <span aria-current="page">Projects</span>
         </nav>
         <h1 className="pagehead__h">Our work</h1>
-        <p className="pagehead__lede">A selection of jobs from around the valley: rooftops lit for the season, shop signs, board upgrades and quiet interior work.</p>
+        <p className="pagehead__lede">Photos from real jobs. Click any project to see more pictures and what we did.</p>
       </header>
 
+      {used.length > 1 && (
       <div className="filters" role="group" aria-label="Filter projects by service">
         <button type="button" aria-pressed={filter === 'all'} onClick={() => setFilter('all')}>
           All projects
@@ -30,6 +31,7 @@ export default function Projects() {
           </button>
         ))}
       </div>
+      )}
 
       <div className="gallery">
         {shown.map((p, i) => (

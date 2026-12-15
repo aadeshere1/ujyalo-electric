@@ -113,6 +113,7 @@ address { font-style: normal; }
   border: 2px solid #ff8db1;
   box-shadow: 0 0 6px rgba(255, 79, 139, 0.9), 0 0 30px rgba(255, 79, 139, 0.4);
 }
+.hero__photo figcaption a { color: inherit; }
 .hero__photo figcaption { color: var(--muted); font-size: 0.95rem; padding-top: 0.75rem; transform: rotate(-1.5deg); }
 @media (max-width: 860px) {
   .hero__in { grid-template-columns: 1fr; }
@@ -311,8 +312,15 @@ address { font-style: normal; }
 .proj__meta { display: flex; flex-wrap: wrap; gap: 0.75rem 2.5rem; margin: 0 0 2rem; }
 .proj__meta dt { color: var(--muted); font-size: 0.9rem; }
 .proj__meta dd { margin: 0; font-weight: 700; }
-.proj__img { width: 100%; border-radius: 6px; aspect-ratio: 3 / 2; object-fit: cover; }
-.proj__body { max-width: 680px; padding-top: 2.25rem; }
+.proj__lead { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
+.proj__body { max-width: 680px; }
+.proj__more { padding-top: clamp(2.5rem, 5vw, 4rem); }
+.proj__more > p { max-width: 60ch; }
+.shot { margin: 0; }
+.shot img { width: 100%; border-radius: 6px; background: var(--night-2); }
+.shot figcaption { color: var(--muted); font-size: 0.95rem; padding-top: 0.6rem; }
+.shots { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 1.75rem 1.5rem; align-items: start; }
+@media (max-width: 860px) { .proj__lead { grid-template-columns: 1fr; } }
 .proj__summary { font-size: 1.3rem; line-height: 1.5; }
 .ticks { list-style: none; padding: 0; margin: 0 0 2rem; }
 .ticks li { position: relative; padding: 0 0 0.75rem 1.6rem; color: var(--muted); }

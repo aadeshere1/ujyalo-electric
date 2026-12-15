@@ -8,8 +8,7 @@ import ProjectFigure from '../components/ProjectFigure.jsx'
 import Clients from '../components/Clients.jsx'
 
 export default function Home() {
-  // The Tihar house is already the hero photo, so leave it out of this strip.
-  const [lead, ...rest] = projects.filter((p) => p.image !== '/images/festival-facade.webp')
+  const [lead, ...rest] = projects
   return (
     <>
       <section className="hero">
@@ -39,13 +38,15 @@ export default function Home() {
           </div>
           <figure className="hero__photo">
             <img
-              src={asset('/images/festival-facade.webp')}
-              alt="Three-storey house lit with warm Tihar curtain lights, installed by our team in Bhaktapur"
-              width="1200"
-              height="800"
+              src={asset('/images/work/j-lon-beauty-parlour-salon-cove-lighting.webp')}
+              alt="J Lon Beauty Parlour salon with warm LED backlit wave wall and arches, lit by our team"
+              width="1600"
+              height="1200"
               fetchpriority="high"
             />
-            <figcaption>Tihar lighting, Bhaktapur</figcaption>
+            <figcaption>
+              <Link to="/projects/j-lon-beauty-parlour-salon-lighting">Salon lighting, J Lon Beauty Parlour</Link>
+            </figcaption>
           </figure>
         </div>
       </section>
